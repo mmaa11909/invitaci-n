@@ -234,7 +234,7 @@ function manejarFormularioRSVP() {
     e.preventDefault();
 
     if (new Date() > FECHA_LIMITE_RSVP) {
-      alert("La fecha límite para confirmar (04/12) ha expirado. Por favor contacta a los novios.");
+      alert("La fecha límite para confirmar (18/12) ha expirado. Por favor contacta a los novios.");
       return;
     }
 
