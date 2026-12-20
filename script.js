@@ -6,7 +6,7 @@ var URL_FOTOS = "https://script.google.com/macros/s/AKfycbzqAmczsKY0dzkIlqpIy0Df
 // Fecha de la boda: 26 de Diciembre de 2026, 15:30 hrs
 var FECHA_BODA = new Date("2026-12-26T15:30:00-04:00");
 var FECHA_HABILITACION_FOTOS = new Date("2026-12-26T15:30:00-03:00");
-var FECHA_LIMITE_RSVP = new Date("2026-12-18T23:59:59-04:00");
+var FECHA_LIMITE_RSVP = new Date("2026-12-22T23:59:59-04:00");
 
 var invitadoActual = null;
 var fotoSeleccionada = null;
@@ -234,7 +234,7 @@ function manejarFormularioRSVP() {
     e.preventDefault();
 
     if (new Date() > FECHA_LIMITE_RSVP) {
-      alert("La fecha límite para confirmar (18/12) ha expirado. Por favor contacta a los novios.");
+      alert("La fecha límite para confirmar (22/12) ha expirado. Por favor contacta a los novios.");
       return;
     }
 
